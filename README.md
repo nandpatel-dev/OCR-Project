@@ -1,0 +1,2 @@
+# OCR-Project
+Gujarati ocr
